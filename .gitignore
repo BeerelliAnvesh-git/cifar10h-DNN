@@ -1,0 +1,27 @@
+# Virtual environment
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Large data files (teammates will download themselves)
+data/cifar-10-batches-py/
+data/cifar-10-python.tar.gz
+
+# Model checkpoints (too large for Git)
+checkpoints/*.pt
+checkpoints/*.pth
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
